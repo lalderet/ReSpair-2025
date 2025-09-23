@@ -7,6 +7,7 @@ function shortendtcc(infile, outfile, m, maxBatchLines)
 
     
     %Example:Shortendtcc_test('inputs_2/dt.cc', 'inputs_2/dt_TEST.cc', 4, 1000)
+    %Run the above example to shorten your file so that there are only quality (more than 4 lines) chunks of blocks
     % Ensure output folder exists
     [outDir,~,~] = fileparts(outfile);
     if ~isempty(outDir) && ~exist(outDir,'dir')
